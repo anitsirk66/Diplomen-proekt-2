@@ -1,0 +1,270 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Student17\\Documents\\Student17_12B\\BookstoreProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{68233EDC-E855-475E-89A6-3B9CC3133ABF}|BookstoreWebApp\\BookstoreWebApp.csproj|c:\\users\\student17\\documents\\student17_12b\\bookstoreproject\\bookstorewebapp\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68233EDC-E855-475E-89A6-3B9CC3133ABF}|BookstoreWebApp\\BookstoreWebApp.csproj|solutionrelative:bookstorewebapp\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68233EDC-E855-475E-89A6-3B9CC3133ABF}|BookstoreWebApp\\BookstoreWebApp.csproj|c:\\users\\student17\\documents\\student17_12b\\bookstoreproject\\bookstorewebapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68233EDC-E855-475E-89A6-3B9CC3133ABF}|BookstoreWebApp\\BookstoreWebApp.csproj|solutionrelative:bookstorewebapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24AC55A1-B6E3-4F69-AB7C-D010AF125DD6}|BookstoreProjectData\\BookstoreProjectData.csproj|c:\\users\\student17\\documents\\student17_12b\\bookstoreproject\\bookstoreprojectdata\\bookstorecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24AC55A1-B6E3-4F69-AB7C-D010AF125DD6}|BookstoreProjectData\\BookstoreProjectData.csproj|solutionrelative:bookstoreprojectdata\\bookstorecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24AC55A1-B6E3-4F69-AB7C-D010AF125DD6}|BookstoreProjectData\\BookstoreProjectData.csproj|c:\\users\\student17\\documents\\student17_12b\\bookstoreproject\\bookstoreprojectdata\\entities\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24AC55A1-B6E3-4F69-AB7C-D010AF125DD6}|BookstoreProjectData\\BookstoreProjectData.csproj|solutionrelative:bookstoreprojectdata\\entities\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24AC55A1-B6E3-4F69-AB7C-D010AF125DD6}|BookstoreProjectData\\BookstoreProjectData.csproj|c:\\users\\student17\\documents\\student17_12b\\bookstoreproject\\bookstoreprojectdata\\entities\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24AC55A1-B6E3-4F69-AB7C-D010AF125DD6}|BookstoreProjectData\\BookstoreProjectData.csproj|solutionrelative:bookstoreprojectdata\\entities\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24AC55A1-B6E3-4F69-AB7C-D010AF125DD6}|BookstoreProjectData\\BookstoreProjectData.csproj|c:\\users\\student17\\documents\\student17_12b\\bookstoreproject\\bookstoreprojectdata\\entities\\publisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24AC55A1-B6E3-4F69-AB7C-D010AF125DD6}|BookstoreProjectData\\BookstoreProjectData.csproj|solutionrelative:bookstoreprojectdata\\entities\\publisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24AC55A1-B6E3-4F69-AB7C-D010AF125DD6}|BookstoreProjectData\\BookstoreProjectData.csproj|c:\\users\\student17\\documents\\student17_12b\\bookstoreproject\\bookstoreprojectdata\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24AC55A1-B6E3-4F69-AB7C-D010AF125DD6}|BookstoreProjectData\\BookstoreProjectData.csproj|solutionrelative:bookstoreprojectdata\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24AC55A1-B6E3-4F69-AB7C-D010AF125DD6}|BookstoreProjectData\\BookstoreProjectData.csproj|c:\\users\\student17\\documents\\student17_12b\\bookstoreproject\\bookstoreprojectdata\\entities\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24AC55A1-B6E3-4F69-AB7C-D010AF125DD6}|BookstoreProjectData\\BookstoreProjectData.csproj|solutionrelative:bookstoreprojectdata\\entities\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24AC55A1-B6E3-4F69-AB7C-D010AF125DD6}|BookstoreProjectData\\BookstoreProjectData.csproj|c:\\users\\student17\\documents\\student17_12b\\bookstoreproject\\bookstoreprojectdata\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24AC55A1-B6E3-4F69-AB7C-D010AF125DD6}|BookstoreProjectData\\BookstoreProjectData.csproj|solutionrelative:bookstoreprojectdata\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24AC55A1-B6E3-4F69-AB7C-D010AF125DD6}|BookstoreProjectData\\BookstoreProjectData.csproj|c:\\users\\student17\\documents\\student17_12b\\bookstoreproject\\bookstoreprojectdata\\entities\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24AC55A1-B6E3-4F69-AB7C-D010AF125DD6}|BookstoreProjectData\\BookstoreProjectData.csproj|solutionrelative:bookstoreprojectdata\\entities\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24AC55A1-B6E3-4F69-AB7C-D010AF125DD6}|BookstoreProjectData\\BookstoreProjectData.csproj|c:\\users\\student17\\documents\\student17_12b\\bookstoreproject\\bookstoreprojectdata\\entities\\publisher_book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24AC55A1-B6E3-4F69-AB7C-D010AF125DD6}|BookstoreProjectData\\BookstoreProjectData.csproj|solutionrelative:bookstoreprojectdata\\entities\\publisher_book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24AC55A1-B6E3-4F69-AB7C-D010AF125DD6}|BookstoreProjectData\\BookstoreProjectData.csproj|c:\\users\\student17\\documents\\student17_12b\\bookstoreproject\\bookstoreprojectdata\\entities\\order_book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24AC55A1-B6E3-4F69-AB7C-D010AF125DD6}|BookstoreProjectData\\BookstoreProjectData.csproj|solutionrelative:bookstoreprojectdata\\entities\\order_book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24AC55A1-B6E3-4F69-AB7C-D010AF125DD6}|BookstoreProjectData\\BookstoreProjectData.csproj|c:\\users\\student17\\documents\\student17_12b\\bookstoreproject\\bookstoreprojectdata\\entities\\promotion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24AC55A1-B6E3-4F69-AB7C-D010AF125DD6}|BookstoreProjectData\\BookstoreProjectData.csproj|solutionrelative:bookstoreprojectdata\\entities\\promotion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24AC55A1-B6E3-4F69-AB7C-D010AF125DD6}|BookstoreProjectData\\BookstoreProjectData.csproj|c:\\users\\student17\\documents\\student17_12b\\bookstoreproject\\bookstoreprojectdata\\entities\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24AC55A1-B6E3-4F69-AB7C-D010AF125DD6}|BookstoreProjectData\\BookstoreProjectData.csproj|solutionrelative:bookstoreprojectdata\\entities\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 184,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Student17\\Documents\\Student17_12B\\BookstoreProject\\BookstoreWebApp\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "BookstoreWebApp\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\Student17\\Documents\\Student17_12B\\BookstoreProject\\BookstoreWebApp\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "BookstoreWebApp\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T10:02:48.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Student17\\Documents\\Student17_12B\\BookstoreProject\\BookstoreWebApp\\Program.cs",
+              "RelativeDocumentMoniker": "BookstoreWebApp\\Program.cs",
+              "ToolTip": "C:\\Users\\Student17\\Documents\\Student17_12B\\BookstoreProject\\BookstoreWebApp\\Program.cs",
+              "RelativeToolTip": "BookstoreWebApp\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBgAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T09:57:12.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Author.cs",
+              "DocumentMoniker": "C:\\Users\\Student17\\Documents\\Student17_12B\\BookstoreProject\\BookstoreProjectData\\Entities\\Author.cs",
+              "RelativeDocumentMoniker": "BookstoreProjectData\\Entities\\Author.cs",
+              "ToolTip": "C:\\Users\\Student17\\Documents\\Student17_12B\\BookstoreProject\\BookstoreProjectData\\Entities\\Author.cs",
+              "RelativeToolTip": "BookstoreProjectData\\Entities\\Author.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T09:41:49.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Student17\\Documents\\Student17_12B\\BookstoreProject\\BookstoreProjectData\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "BookstoreProjectData\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\Student17\\Documents\\Student17_12B\\BookstoreProject\\BookstoreProjectData\\Entities\\User.cs",
+              "RelativeToolTip": "BookstoreProjectData\\Entities\\User.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T07:06:13.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Review.cs",
+              "DocumentMoniker": "C:\\Users\\Student17\\Documents\\Student17_12B\\BookstoreProject\\BookstoreProjectData\\Entities\\Review.cs",
+              "RelativeDocumentMoniker": "BookstoreProjectData\\Entities\\Review.cs",
+              "ToolTip": "C:\\Users\\Student17\\Documents\\Student17_12B\\BookstoreProject\\BookstoreProjectData\\Entities\\Review.cs",
+              "RelativeToolTip": "BookstoreProjectData\\Entities\\Review.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T07:17:14.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookstoreContext.cs",
+              "DocumentMoniker": "C:\\Users\\Student17\\Documents\\Student17_12B\\BookstoreProject\\BookstoreProjectData\\BookstoreContext.cs",
+              "RelativeDocumentMoniker": "BookstoreProjectData\\BookstoreContext.cs",
+              "ToolTip": "C:\\Users\\Student17\\Documents\\Student17_12B\\BookstoreProject\\BookstoreProjectData\\BookstoreContext.cs",
+              "RelativeToolTip": "BookstoreProjectData\\BookstoreContext.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAcwJwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T06:49:02.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Publisher_Book.cs",
+              "DocumentMoniker": "C:\\Users\\Student17\\Documents\\Student17_12B\\BookstoreProject\\BookstoreProjectData\\Entities\\Publisher_Book.cs",
+              "RelativeDocumentMoniker": "BookstoreProjectData\\Entities\\Publisher_Book.cs",
+              "ToolTip": "C:\\Users\\Student17\\Documents\\Student17_12B\\BookstoreProject\\BookstoreProjectData\\Entities\\Publisher_Book.cs",
+              "RelativeToolTip": "BookstoreProjectData\\Entities\\Publisher_Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T07:21:59.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Publisher.cs",
+              "DocumentMoniker": "C:\\Users\\Student17\\Documents\\Student17_12B\\BookstoreProject\\BookstoreProjectData\\Entities\\Publisher.cs",
+              "RelativeDocumentMoniker": "BookstoreProjectData\\Entities\\Publisher.cs",
+              "ToolTip": "C:\\Users\\Student17\\Documents\\Student17_12B\\BookstoreProject\\BookstoreProjectData\\Entities\\Publisher.cs",
+              "RelativeToolTip": "BookstoreProjectData\\Entities\\Publisher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T07:20:58.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Order_Book.cs",
+              "DocumentMoniker": "C:\\Users\\Student17\\Documents\\Student17_12B\\BookstoreProject\\BookstoreProjectData\\Entities\\Order_Book.cs",
+              "RelativeDocumentMoniker": "BookstoreProjectData\\Entities\\Order_Book.cs",
+              "ToolTip": "C:\\Users\\Student17\\Documents\\Student17_12B\\BookstoreProject\\BookstoreProjectData\\Entities\\Order_Book.cs",
+              "RelativeToolTip": "BookstoreProjectData\\Entities\\Order_Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T07:13:36.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\Student17\\Documents\\Student17_12B\\BookstoreProject\\BookstoreProjectData\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "BookstoreProjectData\\Entities\\Order.cs",
+              "ToolTip": "C:\\Users\\Student17\\Documents\\Student17_12B\\BookstoreProject\\BookstoreProjectData\\Entities\\Order.cs",
+              "RelativeToolTip": "BookstoreProjectData\\Entities\\Order.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAACEAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T07:08:32.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Genre.cs",
+              "DocumentMoniker": "C:\\Users\\Student17\\Documents\\Student17_12B\\BookstoreProject\\BookstoreProjectData\\Entities\\Genre.cs",
+              "RelativeDocumentMoniker": "BookstoreProjectData\\Entities\\Genre.cs",
+              "ToolTip": "C:\\Users\\Student17\\Documents\\Student17_12B\\BookstoreProject\\BookstoreProjectData\\Entities\\Genre.cs",
+              "RelativeToolTip": "BookstoreProjectData\\Entities\\Genre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T06:57:33.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\Student17\\Documents\\Student17_12B\\BookstoreProject\\BookstoreProjectData\\Entities\\Book.cs",
+              "RelativeDocumentMoniker": "BookstoreProjectData\\Entities\\Book.cs",
+              "ToolTip": "C:\\Users\\Student17\\Documents\\Student17_12B\\BookstoreProject\\BookstoreProjectData\\Entities\\Book.cs",
+              "RelativeToolTip": "BookstoreProjectData\\Entities\\Book.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAA8wDUAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T06:59:42.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Promotion.cs",
+              "DocumentMoniker": "C:\\Users\\Student17\\Documents\\Student17_12B\\BookstoreProject\\BookstoreProjectData\\Entities\\Promotion.cs",
+              "RelativeDocumentMoniker": "BookstoreProjectData\\Entities\\Promotion.cs",
+              "ToolTip": "C:\\Users\\Student17\\Documents\\Student17_12B\\BookstoreProject\\BookstoreProjectData\\Entities\\Promotion.cs",
+              "RelativeToolTip": "BookstoreProjectData\\Entities\\Promotion.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAA0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T06:58:13.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Event.cs",
+              "DocumentMoniker": "C:\\Users\\Student17\\Documents\\Student17_12B\\BookstoreProject\\BookstoreProjectData\\Entities\\Event.cs",
+              "RelativeDocumentMoniker": "BookstoreProjectData\\Entities\\Event.cs",
+              "ToolTip": "C:\\Users\\Student17\\Documents\\Student17_12B\\BookstoreProject\\BookstoreProjectData\\Entities\\Event.cs",
+              "RelativeToolTip": "BookstoreProjectData\\Entities\\Event.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAA0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T06:55:28.419Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

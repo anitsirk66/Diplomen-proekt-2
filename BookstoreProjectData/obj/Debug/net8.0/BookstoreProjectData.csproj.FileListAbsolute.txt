@@ -1,0 +1,6 @@
+C:\Users\Student17\Documents\Student17_12B\BookstoreProject\BookstoreProjectData\obj\Debug\net8.0\BookstoreProjectData.csproj.AssemblyReference.cache
+C:\Users\Student17\Documents\Student17_12B\BookstoreProject\BookstoreProjectData\obj\Debug\net8.0\BookstoreProjectData.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student17\Documents\Student17_12B\BookstoreProject\BookstoreProjectData\obj\Debug\net8.0\BookstoreProjectData.AssemblyInfoInputs.cache
+C:\Users\Student17\Documents\Student17_12B\BookstoreProject\BookstoreProjectData\obj\Debug\net8.0\BookstoreProjectData.AssemblyInfo.cs
+C:\Users\Student17\Documents\Student17_12B\BookstoreProject\BookstoreProjectData\obj\Debug\net8.0\BookstoreProjectData.csproj.CoreCompileInputs.cache
+C:\Users\Student17\Documents\Student17_12B\BookstoreProject\BookstoreProjectData\obj\Debug\net8.0\BookstoreProjectData.sourcelink.json
